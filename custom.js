@@ -24,22 +24,22 @@ function generatePassportNumber() {
 }
 
 // Example DOB (replace with actual value or generate randomly)
-const dob = new Date("1993-01-31");
+const dob = new Date("1993-12-18");
 const visaStartDate = new Date()
 const visaExpiryDate = new Date("2026-01-01")
-const expirtyDate = new Date("2029-01-01")
+const expirtyDate = new Date("2033-10-04")
 
 const newDocument = {
-    loginName: "Jain",
-    familyName: "Jain",
-    firstName: "Jain",
-    dob: "01/10/2025",
+    loginName: "Anshul",
+    familyName: "Anshul",
+    firstName: "Anshul",
+    dob: "16/11/2006",
     gender: "Male",
-    visaType: "arrival",
-    visaStartDate: "08/10/25",
+    visaType: "Work",
+    visaStartDate: "27/10/2025",
     firstEntryBefore: "firstEntryBefore",
-    passportNationality: "Andorra",
-    passportNumber: "123456",
+    passportNationality: "India",
+    passportNumber: "Y1564756",
     clientNumber: generateClientNumber(),
     visaExpiryDate: visaExpiryDate,
     numberOfEntries: "numberOfEntries",
