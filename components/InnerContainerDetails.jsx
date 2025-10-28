@@ -307,7 +307,7 @@ export default function InnerContainerDetails() {
             </div>
             <div>
               <span className={styles.fauxLabel}>Visa Expiry</span>
-              <span className={shouldFetch ? `${styles.animatedBackground} ${styles.animatedBackgroundForD}` : ""}>{expiryDate}</span>
+              <span className={shouldFetch ? `${styles.animatedBackground} ${styles.animatedBackgroundForD}` : ""}>{visaExpiryDate}</span>
             </div>
           </div>
           <div id="innerContainer_mainContent_bottomRow" className={styles.div}>
